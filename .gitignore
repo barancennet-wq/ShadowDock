@@ -1,0 +1,13 @@
+*.ps1
+*.exe
+*.dll
+*.zip
+*.bundle
+*.log
+*.pcap*
+*.env
+.env*
+*.key
+*.pem
+private/
+internal/
