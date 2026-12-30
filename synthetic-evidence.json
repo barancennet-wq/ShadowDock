@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "records": [
+    {"id": "sample-a", "kind": "availability", "status": "pass"},
+    {"id": "sample-b", "kind": "configuration", "status": "fail"},
+    {"id": "sample-c", "kind": "integrity", "status": "unknown"},
+    {"id": "sample-d", "kind": "configuration", "status": "pass"}
+  ]
+}
